@@ -553,7 +553,7 @@ wheels = [
 
 [[package]]
 name = "bioio-ome-zarr"
-version = "4.0.0"
+version = "4.1.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "bioio-base" },
@@ -564,9 +564,9 @@ dependencies = [
     { name = "xarray" },
     { name = "zarr" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b9/1a/800f6053435247c47708af48fa785057b2b024ec726d06a71ad3ddcb2808/bioio_ome_zarr-4.0.0.tar.gz", hash = "sha256:62a5abd74276b8afea3003c7593c509b9e00e89e7a37fcb2890466813fa8eab9", size = 51706, upload-time = "2026-11-24T22:31:21.099Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/24/2d/a0a08942cf01d075a2d1fe59bf847665688ebb43f8a6ad235107bd819f7f/bioio_ome_zarr-4.1.0.tar.gz", hash = "sha256:ddea8ee6ae8423229b7ce167ada8f41415edb360c351ab81884ab2881f3c3ef0", size = 52525, upload-time = "2026-12-01T00:41:24.784Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/23/98/026a57f97d3656538b5b47f9f28812e7bf3e466235aba73f8fcd3b4fdf13/bioio_ome_zarr-4.0.0-py3-none-any.whl", hash = "sha256:6e31df8e14d834d17553e632fc631b0efff83fe60e9b8677779366271546bb87", size = 38183, upload-time = "2026-11-24T22:31:19.507Z" },
+    { url = "https://files.pythonhosted.org/packages/63/56/cc68b94f8a9695a475e566536199d71f95c63f9a80eab39b8573a3d9e556/bioio_ome_zarr-4.1.0-py3-none-any.whl", hash = "sha256:b3bd7c23cbd45d3dc9f558c4b3dc24f6feff0ca7d77009b7d26c93d40a29f36f", size = 38638, upload-time = "2026-12-01T00:41:23.548Z" },
 ]
 
 [[package]]
@@ -3171,7 +3171,7 @@ requires-dist = [
     { name = "bioio-bioformats", specifier = ">=3.0.0" },
     { name = "bioio-lif", specifier = ">=3.1.0" },
     { name = "bioio-ome-tiff", specifier = ">=2.0.0" },
-    { name = "bioio-ome-zarr", specifier = ">=4.0.0" },
+    { name = "bioio-ome-zarr", specifier = ">=4.1.0" },
     { name = "bioio-tifffile", specifier = ">=2.0.0" },
     { name = "click", specifier = ">=8.5.1" },
     { name = "ipykernel", marker = "extra == 'docs'", specifier = ">=7.4.0" },
