@@ -513,7 +513,7 @@ wheels = [
 
 [[package]]
 name = "bioio-lif"
-version = "3.1.1"
+version = "3.2.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "bioio-base" },
@@ -524,9 +524,9 @@ dependencies = [
     { name = "pyyaml" },
     { name = "xarray" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/eb/29/7aeb5717d76335d03bd1a881622308c313f5949dc07471191ca4c031afa0/bioio_lif-3.1.1.tar.gz", hash = "sha256:acfa73f92e8d8dbd11309a80b6784d35a28541f28778d9f77fd2c4276b9b5dfe", size = 24151, upload-time = "2026-12-03T19:07:22.064Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/8a/96/c31396064c60a179e9fbd94b831ba84011b3b905e5f941e137fbd993b1f1/bioio_lif-3.2.0.tar.gz", hash = "sha256:0e4164071003e500f63df22f12a7bbab8192c8470c1601ae228a014dff1eee85", size = 25538, upload-time = "2026-12-07T22:13:53.925Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/08/c1/d3131705cea3820852e27305b7745405eb31e6eef81b4d8c65b1d9c57ad6/bioio_lif-3.1.1-py3-none-any.whl", hash = "sha256:3a7776d840d12bb9b0c4fa25df69f6df04f13f5f6c8fdcce76591af0d33aa0d2", size = 15288, upload-time = "2026-12-03T19:07:21.032Z" },
+    { url = "https://files.pythonhosted.org/packages/d4/0d/6526e1cc20979f6ac13c3b2ee97db2ad4f9b5a6907f3a586075b1eef0dc5/bioio_lif-3.2.0-py3-none-any.whl", hash = "sha256:29ca90dd2f473f52940ca53d194f34e530e069e6111f424d847861a50c30767f", size = 16690, upload-time = "2026-12-07T22:13:52.825Z" },
 ]
 
 [[package]]
@@ -3175,7 +3175,7 @@ requires-dist = [
     { name = "bioio", specifier = ">=4.0.1" },
     { name = "bioio", marker = "extra == 'docs'" },
     { name = "bioio-bioformats", specifier = ">=3.0.0" },
-    { name = "bioio-lif", specifier = ">=3.1.1" },
+    { name = "bioio-lif", specifier = ">=3.2.0" },
     { name = "bioio-ome-tiff", specifier = ">=2.0.1" },
     { name = "bioio-ome-zarr", specifier = ">=4.1.2" },
     { name = "bioio-tifffile", specifier = ">=2.0.1" },
