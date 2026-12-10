@@ -19,7 +19,7 @@ classifiers = [
   "Development Status :: 3 - Alpha",
 ]
 dependencies = [
-  "bioio>=4.0.1",
+  "bioio>=4.0.2",
   "bioio-bioformats>=3.0.0",
   "bioio-lif>=3.2.0",
   "bioio-ome-tiff>=2.0.1",
