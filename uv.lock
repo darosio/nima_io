@@ -460,7 +460,7 @@ wheels = [
 
 [[package]]
 name = "bioio"
-version = "4.0.1"
+version = "4.0.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "bioio-base" },
@@ -470,9 +470,9 @@ dependencies = [
     { name = "ome-types", extra = ["lxml"] },
     { name = "semver" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/88/04/71172ba4472acaa6d37ea9438deb0405456a6567871b2e551b1712a55052/bioio-4.0.1.tar.gz", hash = "sha256:656ad401409643c2310028677e6d5815d8716575bef7b33d22c35970142669e3", size = 65132, upload-time = "2026-12-02T18:44:28.297Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/52/b5/07e31ca0e4927203f9c8877bbb60773218780bb4a892d7ae717bc8b4e5d4/bioio-4.0.2.tar.gz", hash = "sha256:f0c8f8eb302316297e953ddadab7e8de6cc6bae1d9c5f1e437e9477e491e4bea", size = 65134, upload-time = "2026-12-10T21:09:24.353Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b8/a4/35b56112503661553280d03906a8c80c4d0d903df1c4911dd62df22602e7/bioio-4.0.1-py3-none-any.whl", hash = "sha256:bd55a3ca4cb35d6b5cf387b09f6f81ac34becd5118e6c9533111bb531d306340", size = 44894, upload-time = "2026-12-02T18:44:26.927Z" },
+    { url = "https://files.pythonhosted.org/packages/0b/30/51ba657ad28b58b409dd6c6d3fb98d785169852acff7d07ad45bffba73a9/bioio-4.0.2-py3-none-any.whl", hash = "sha256:68fa41abec7647d23f416a1eae2653ee01b7f5e1fced0b9a888ae09f15cc20c3", size = 44892, upload-time = "2026-12-10T21:09:23.153Z" },
 ]
 
 [[package]]
@@ -3172,7 +3172,7 @@ tests = [
 
 [package.metadata]
 requires-dist = [
-    { name = "bioio", specifier = ">=4.0.1" },
+    { name = "bioio", specifier = ">=4.0.2" },
     { name = "bioio", marker = "extra == 'docs'" },
     { name = "bioio-bioformats", specifier = ">=3.0.0" },
     { name = "bioio-lif", specifier = ">=3.2.2" },
