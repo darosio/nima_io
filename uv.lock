@@ -571,7 +571,7 @@ wheels = [
 
 [[package]]
 name = "bioio-tifffile"
-version = "2.0.1"
+version = "2.0.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "bioio-base" },
@@ -582,9 +582,9 @@ dependencies = [
     { name = "tifffile", extra = ["zarr"] },
     { name = "xarray" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/10/01/73864d553509c8b16f50912e42d4ff85fd907efbcc1d2725ac1428a1c5c7/bioio_tifffile-2.0.1.tar.gz", hash = "sha256:d259f455a242a4ad674c574855f48ba3fab662ae9110def3e6e4d1610a9578ec", size = 20670, upload-time = "2026-12-03T19:08:06.157Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/bb/d6/0eb5cc1b3e64e4ad95147b309ddcc73f6665c9f359ee6967d418e4ccd9ef/bioio_tifffile-2.0.2.tar.gz", hash = "sha256:b085f02d45dc898b00eb8ce030f31b346421a1030873414ef2ed4502f28fc3c0", size = 20668, upload-time = "2026-12-10T21:11:58.604Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ca/8a/8e21263a6a9ba976fde13c526b2e989518913ce6475f7568126e7d927ed6/bioio_tifffile-2.0.1-py3-none-any.whl", hash = "sha256:0276e23e3970c40738530298ddc6747a0cf58ee2dacab10e48532bc0e7080fe2", size = 12010, upload-time = "2026-12-03T19:08:05.069Z" },
+    { url = "https://files.pythonhosted.org/packages/3a/23/b95e471c237ec0ea1eed9d3980d126a0fc75b4d6c20fd7baac76230b3702/bioio_tifffile-2.0.2-py3-none-any.whl", hash = "sha256:c59efbf6b6ba6bc19f09c59527f74f31998551a09d1c5550f6355bdc2517d855", size = 11503, upload-time = "2026-12-10T21:11:57.55Z" },
 ]
 
 [[package]]
@@ -3178,7 +3178,7 @@ requires-dist = [
     { name = "bioio-lif", specifier = ">=3.2.2" },
     { name = "bioio-ome-tiff", specifier = ">=2.0.1" },
     { name = "bioio-ome-zarr", specifier = ">=4.1.2" },
-    { name = "bioio-tifffile", specifier = ">=2.0.1" },
+    { name = "bioio-tifffile", specifier = ">=2.0.2" },
     { name = "click", specifier = ">=8.5.1" },
     { name = "ipykernel", marker = "extra == 'docs'", specifier = ">=7.4.0" },
     { name = "jupyter", marker = "extra == 'docs'", specifier = ">=1.1.1" },
