@@ -1,6 +1,6 @@
 {
   "template": "https://github.com/darosio/cookiecutter-python.git",
-  "commit": "cdf30b74eb129abe4d11d4664033220da4585a54",
+  "commit": "614ce1fa59079153af3975a2c100f92b1ebf3c9e",
   "checkout": null,
   "context": {
     "cookiecutter": {
@@ -21,7 +21,7 @@
         "*.yml"
       ],
       "_template": "https://github.com/darosio/cookiecutter-python.git",
-      "_commit": "cdf30b74eb129abe4d11d4664033220da4585a54"
+      "_commit": "614ce1fa59079153af3975a2c100f92b1ebf3c9e"
     }
   },
   "directory": null
